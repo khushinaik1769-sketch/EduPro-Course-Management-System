@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Course Updated - EduPro</title>
+</head>
+
+<body style="margin:0;padding:20px;background:#f4f4f4;font-family:Arial,sans-serif;">
+
+  <div style="max-width:600px;margin:auto;background:#ffffff;padding:30px;border-radius:10px;">
+
+    <h1 style="color:#2563eb;">Course Update Notification</h1>
+
+    <p>Hello {{name}},</p>
+
+    <p>
+      Your enrolled course has been updated by the instructor.
+    </p>
+
+    <div style="background:#f1f5f9;padding:20px;border-radius:8px;">
+      <h2 style="color:#1e293b;">{{courseTitle}}</h2>
+
+      <p><strong>Updated By:</strong> {{instructorName}}</p>
+
+      <p><strong>Update Details:</strong> {{updateMessage}}</p>
+    </div>
+
+    <p>Please visit your course dashboard to view the latest changes.</p>
+
+    <a href="{{courseUrl}}"
+       style="display:inline-block;padding:12px 24px;background:#2563eb;color:#ffffff;text-decoration:none;border-radius:6px;">
+      View Updated Course
+    </a>
+
+    <p style="margin-top:30px;">Thank you for learning with EduPro!</p>
+
+    <p><strong>EduPro Team</strong></p>
+
+  </div>
+
+</body>
+</html>

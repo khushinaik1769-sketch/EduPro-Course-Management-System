@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Course Enrollment Successful</title>
+</head>
+
+<body style="margin:0;padding:20px;background:#f4f4f4;font-family:Arial,sans-serif;">
+
+  <div style="max-width:600px;margin:auto;background:#ffffff;padding:30px;border-radius:10px;">
+
+    <h1 style="color:#2563eb;">Enrollment Successful!</h1>
+
+    <p>Hello {{name}},</p>
+
+    <p>
+      Congratulations! You have successfully enrolled in the following course.
+    </p>
+
+    <div style="background:#f1f5f9;padding:20px;border-radius:8px;">
+      <h2 style="color:#1e293b;">{{courseTitle}}</h2>
+      <p><strong>Instructor:</strong> {{instructorName}}</p>
+      <p><strong>Duration:</strong> {{duration}}</p>
+    </div>
+
+    <p>You can now start learning from your dashboard.</p>
+
+    <a href="{{courseUrl}}"
+       style="display:inline-block;padding:12px 24px;background:#2563eb;color:#ffffff;text-decoration:none;border-radius:6px;">
+      Start Learning
+    </a>
+
+    <p style="margin-top:30px;">Happy Learning!</p>
+
+    <p><strong>EduPro Team</strong></p>
+
+  </div>
+
+</body>
+</html>

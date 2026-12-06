@@ -1,0 +1,300 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* PAGE */
+
+.certificates-page {
+  min-height: 100vh;
+  padding: 40px 25px;
+  background: #f4f5f6 !important;
+  color: #222;
+}
+
+.certificates-page > div {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* PAGE TITLE */
+
+.certificates-page h1 {
+  color: #172c38 !important;
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.certificates-page h1 + p {
+  color: #737373 !important;
+}
+
+/* REFRESH */
+
+.certificates-page > div > div:first-child button {
+  background: #173d46 !important;
+  color: white !important;
+  border-radius: 5px;
+  padding: 11px 25px;
+}
+
+/* COUNT */
+
+.certificates-page > div > div:nth-child(3) {
+  background: white !important;
+  padding: 22px;
+  border-radius: 8px;
+  border-left: 5px solid #e8a23b;
+  box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.certificates-page > div > div:nth-child(3) p {
+  color: #777 !important;
+}
+
+.certificates-page > div > div:nth-child(3) h2 {
+  color: #173d46 !important;
+}
+
+/* CERTIFICATE OUTER CARD */
+
+.certificates-page .grid > div {
+  position: relative;
+  overflow: hidden;
+  padding: 10px;
+  background: #fff !important;
+  border: 1px solid #d7d7d7 !important;
+  border-radius: 0 !important;
+  box-shadow: 0 12px 30px rgba(0,0,0,.13) !important;
+  transition: .3s ease;
+}
+
+.certificates-page .grid > div:hover {
+  transform: translateY(-5px);
+}
+
+/* INNER CERTIFICATE BORDER */
+
+.certificates-page .grid > div::before {
+  content: "";
+  position: absolute;
+  inset: 17px;
+  border: 2px solid #d9b45a;
+  z-index: 4;
+  pointer-events: none;
+}
+
+/* GEOMETRIC CORNER DECORATION */
+
+.certificates-page .grid > div::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 125px;
+  height: 125px;
+  background:
+    linear-gradient(135deg, transparent 50%, #f15a36 50%) 0 0 / 50% 50%,
+    linear-gradient(45deg, transparent 50%, #20a6a0 50%) 100% 0 / 50% 50%,
+    linear-gradient(225deg, transparent 50%, #f5a34c 50%) 0 100% / 50% 50%,
+    linear-gradient(315deg, transparent 50%, #173d46 50%) 100% 100% / 50% 50%;
+  background-repeat: no-repeat;
+  opacity: .9;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* HEADER */
+
+.certificates-page .grid > div > div:first-child {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 210px;
+  padding: 55px 30px 20px !important;
+  background: #fff !important;
+  border-bottom: 0;
+}
+
+/* HIDE TROPHY CIRCLE BACKGROUND */
+
+.certificates-page .grid > div > div:first-child > div:first-child {
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  width: 48px;
+  height: 48px;
+  background: #173d46 !important;
+  border: 2px solid #d9b45a;
+  border-radius: 50%;
+  font-size: 25px;
+}
+
+/* CERTIFICATE HEADING */
+
+.certificates-page .grid > div > div:first-child h3 {
+  color: #172d38 !important;
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 20px;
+}
+
+/* SUB HEADING */
+
+.certificates-page .grid > div > div:first-child p {
+  color: #263d45 !important;
+  font-family: 'Playfair Display', serif;
+  font-size: 15px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* DETAILS SECTION */
+
+.certificates-page .grid > div > div:last-child {
+  position: relative;
+  padding: 20px 35px 35px !important;
+  background: #fff !important;
+  text-align: center;
+}
+
+/* PRESENTED TO LABEL */
+
+.certificates-page .grid > div > div:last-child > div:nth-child(2) {
+  margin-top: 15px;
+}
+
+.certificates-page .grid > div > div:last-child > div:nth-child(2) > p:first-child {
+  color: #222 !important;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* STUDENT NAME - SIGNATURE STYLE */
+
+.certificates-page .grid > div > div:last-child > div:nth-child(2) > p:last-child {
+  color: #142c36 !important;
+  font-family: 'Great Vibes', cursive;
+  font-size: 43px;
+  font-weight: 400;
+  line-height: 1.4;
+  border-bottom: 1px solid #777;
+  display: inline-block;
+  min-width: 65%;
+  padding: 0 15px 8px;
+  margin-top: 8px;
+}
+
+/* COURSE NAME */
+
+.certificates-page .grid > div > div:last-child > div:first-child h3 {
+  color: #263e43 !important;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* OTHER DETAILS */
+
+.certificates-page .grid > div > div:last-child > div:nth-child(3),
+.certificates-page .grid > div > div:last-child > div:nth-child(4),
+.certificates-page .grid > div > div:last-child > div:nth-child(5) {
+  display: inline-block;
+  vertical-align: top;
+  width: 32%;
+  margin-top: 25px;
+  padding: 8px;
+}
+
+.certificates-page .grid > div > div:last-child > div:nth-child(3) p,
+.certificates-page .grid > div > div:last-child > div:nth-child(4) p,
+.certificates-page .grid > div > div:last-child > div:nth-child(5) p {
+  color: #263d45 !important;
+  font-size: 11px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.certificates-page .grid > div > div:last-child > div:nth-child(5) {
+  width: 100%;
+  border-top: 1px solid #d7d7d7;
+}
+
+.certificates-page .grid > div > div:last-child .font-mono {
+  color: #a77c2d !important;
+  font-size: 12px;
+}
+
+/* DOWNLOAD BUTTON */
+
+.certificates-page .grid > div > div:last-child button {
+  position: relative;
+  z-index: 6;
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  background: #173d46 !important;
+  color: white !important;
+  border: 2px solid #d9b45a !important;
+  border-radius: 4px !important;
+  font-weight: 700;
+  transition: .3s ease;
+}
+
+.certificates-page .grid > div > div:last-child button:hover {
+  background: #d9b45a !important;
+  color: #173d46 !important;
+}
+
+/* EMPTY STATE */
+
+.certificates-page .text-center {
+  background: white !important;
+  border: 1px solid #d9b45a;
+  padding: 60px 25px;
+}
+
+.certificates-page .text-center h2 {
+  color: #173d46 !important;
+}
+
+/* ERROR */
+
+.certificates-page .text-red-700 {
+  background: #fff1f0;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .certificates-page {
+    padding: 20px 12px;
+  }
+
+  .certificates-page .grid > div > div:first-child h3 {
+    font-size: 25px;
+  }
+
+  .certificates-page .grid > div > div:last-child > div:nth-child(2) > p:last-child {
+    font-size: 34px;
+  }
+
+  .certificates-page .grid > div > div:last-child > div:nth-child(3),
+  .certificates-page .grid > div > div:last-child > div:nth-child(4) {
+    width: 48%;
+  }
+
+  .certificates-page .grid > div > div:last-child > div:nth-child(5) {
+    width: 100%;
+  }
+}

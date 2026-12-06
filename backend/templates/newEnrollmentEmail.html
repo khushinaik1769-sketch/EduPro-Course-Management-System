@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>New Student Enrollment - EduPro</title>
+</head>
+<body style="margin:0;padding:20px;background:#f4f4f4;font-family:Arial,sans-serif;">
+  <div style="max-width:600px;margin:auto;background:#ffffff;padding:30px;border-radius:10px;">
+    <h1 style="color:#2563eb;">New Student Enrolled!</h1>
+
+    <p>Hello {{instructorName}},</p>
+
+    <p>A new student has successfully enrolled in your course.</p>
+
+    <div style="background:#f1f5f9;padding:20px;border-radius:8px;">
+      <h2 style="color:#1e293b;">{{courseTitle}}</h2>
+      <p><strong>Student Name:</strong> {{studentName}}</p>
+      <p><strong>Student Email:</strong> {{studentEmail}}</p>
+    </div>
+
+    <p>Visit your instructor dashboard to view your enrolled students.</p>
+
+    <a href="{{dashboardUrl}}"
+       style="display:inline-block;padding:12px 24px;background:#2563eb;color:#ffffff;text-decoration:none;border-radius:6px;">
+      View Dashboard
+    </a>
+
+    <p style="margin-top:30px;"><strong>EduPro Team</strong></p>
+  </div>
+</body>
+</html>
